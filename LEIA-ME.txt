@@ -1,0 +1,33 @@
+MINHAS CONTAS - PWA v1.0
+
+INSTALAÇÃO
+1. Hospede todos os arquivos desta pasta em um site HTTPS (ex.: GitHub Pages, Netlify).
+2. Abra o endereço no Safari do iPhone.
+3. Toque Compartilhar > Adicionar à Tela de Início > Adicionar.
+4. Abra o ícone Minhas Contas. O aplicativo funciona offline depois de carregado.
+
+TESTE NO WINDOWS
+Na pasta do projeto execute: python -m http.server 8000
+Abra http://localhost:8000 no navegador do computador. Para iPhone, use hospedagem HTTPS.
+
+DADOS E BACKUP
+Os dados são armazenados no localStorage do navegador/dispositivo, sem sincronização.
+Use Ajustes > Exportar backup JSON periodicamente. Limpar dados do Safari, trocar de aparelho
+ou remover dados do site pode apagar as informações. Restaurar backup substitui dados existentes.
+
+ALERTAS
+Alertas de contas vencendo em 3, 1 e 0 dias aparecem quando o app é aberto.
+Notificações de sistema com o app fechado NÃO são suportadas nesta versão local-only.
+Em Ajustes, exporte arquivo .ics com os próximos 12 meses e alarmes de 3, 1 e 0 dias.
+Importe o arquivo em aplicativo de calendário compatível (pode ser mais simples via Mac/Outlook/Google Calendar).
+Os avisos dependem de o calendário aceitar os alarmes e das permissões do iPhone.
+A exportação é uma fotografia do momento: se mudar contas, exporte novamente e remova eventos antigos.
+
+CONTAS RECORRENTES E VARIÁVEIS
+O cadastro cria vencimentos mensais a partir da data inicial. Meses curtos ajustam dia 29/30/31
+para o último dia do mês. Ao editar conta existente, a seção 'Competência selecionada' permite
+sobrescrever valor e vencimento somente para o mês exibido. Pagamento é registrado por competência.
+
+LIMITAÇÕES
+Sem login, sincronização, servidor ou push em segundo plano. Não é um app bancário.
+A exclusão de uma conta também remove seu histórico. Não registre senhas ou dados bancários.
